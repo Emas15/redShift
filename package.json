@@ -1,5 +1,5 @@
 {
-  "name": "proj_idea",
+  "name": "redshift",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,9 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/react": "^4.0.206",
+    "@ai-sdk/xai": "^5.0.65",
+    "ai": "^7.1.10",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "stripe": "^23.3.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

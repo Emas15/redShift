@@ -1,0 +1,16 @@
+---
+description: How General and Data Engineer lessons differ when adding or rewriting a service
+alwaysApply: true
+---
+
+# Lesson dialects
+
+When a service is added or a lesson is rewritten:
+
+- **General** is the overall idea of that service, learned from its current official AWS docs. Plain language. Do not center it on the data-engineer pipeline (raw and clean CSV, nulls, a Glue job, Athena).
+- **Data Engineer** is a separate lesson about how a data engineer uses that service. Different picture, steps, example, and quizzes. Not a caption swap of General.
+- Do not copy AWS docs verbatim. Link the official doc already stored for the service.
+- Keep diagram labels short so text stays inside the boxes.
+- Beginner only. No dollar amounts. Official icons stay unmodified.
+
+S3 is the pattern. General is any file, a bucket, an object, and a key. Data Engineer is the bucket, key, and access path a pipeline uses.
